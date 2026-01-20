@@ -124,7 +124,7 @@ export default function HomePage() {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1, delay: 0.2 }}
             >
-              <div className="relative w-[500px] h-32 md:w-[600px] md:h-40">
+              <div className="relative w-64 h-20 md:w-80 md:h-24">
                 <Image
                   src="/logo-smokies-hero.png"
                   alt="SMOKIES"
@@ -141,10 +141,9 @@ export default function HomePage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.4 }}
             >
-              Il punto di riferimento
-              <br />
+              Il tuo svapo in{' '}
               <span className="bg-gradient-to-r from-green-400 via-emerald-300 to-green-400 bg-clip-text text-transparent drop-shadow-lg">
-                per lo svapo in Liguria
+                Liguria
               </span>
             </motion.h1>
             
